@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no" />
+  <title>Crash Circuit</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <div id="hud">
+    <div class="brand"><span>CRASH</span><b>CIRCUIT</b></div>
+    <div class="stats">
+      <div><small>SCORE</small><strong id="score">00000</strong></div>
+      <div><small>BEST</small><strong id="best">00000</strong></div>
+    </div>
+  </div>
+  <div id="damage"><div id="damageFill"></div></div>
+  <div id="speed"><strong id="speedValue">0</strong><small>KM/H</small></div>
+  <div id="menu" class="panel">
+    <div class="eyebrow">NEON DANGER</div>
+    <h1>CRASH<br/><em>CIRCUIT</em></h1>
+    <p>Drift fast. Hit traffic. Survive the chaos.</p>
+    <button id="start">START ENGINE <span>›</span></button>
+    <div class="controls"><b>← →</b> STEER <i></i> <b>SHIFT</b> BOOST</div>
+  </div>
+  <div id="gameOver" class="panel hidden">
+    <div class="eyebrow red">VEHICLE DESTROYED</div>
+    <h2>WRECKED</h2>
+    <div class="final"><small>FINAL SCORE</small><strong id="finalScore">0</strong></div>
+    <button id="restart">DRIVE AGAIN <span>↻</span></button>
+  </div>
+  <div id="touchLeft" class="touch"><span>‹</span></div>
+  <div id="touchRight" class="touch"><span>›</span></div>
+  <div id="touchBoost" class="touch boost">BOOST</div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
